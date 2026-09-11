@@ -7,7 +7,7 @@
 ## Installing
 
 1. Install NeoForge 21.1.235+ for Minecraft 1.21.1.
-2. Get `alertmod-1.0.0.jar` — either from the [Releases](https://github.com/Ribeiro-73/alertmod/releases) page (if one has been published) or by building it yourself, see [For Developers](For-Developers).
+2. Download `alertmod-1.0.0.jar` from the [Releases](https://github.com/Ribeiro-73/alertmod/releases) page, or build it yourself — see [For Developers](For-Developers).
 3. Drop the `.jar` into your instance's `mods` folder.
 4. The mod must be installed on **both the server and the client** to work — it uses its own network packets to send alerts.
 
